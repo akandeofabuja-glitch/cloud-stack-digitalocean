@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Screen Looks Washed Out on Windows 10: 7 Causes and 9 Fixes</title>
+<meta name="description" content="Washed-out screen on Windows 10? 7 causes and 9 fixes — HDR, RGB range, color filters, Night Light, calibration, drivers — plus the monitor or cable test.">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.65;color:#222;max-width:760px;margin:0 auto;padding:24px 16px}
+h1{font-size:1.7em;line-height:1.3}
+h2{font-size:1.25em;margin-top:1.6em}
+a{color:#0b5fff}
+table{border-collapse:collapse;width:100%;margin:1em 0}
+th,td{border:1px solid #ccc;padding:8px;text-align:left}
+</style>
+</head>
+<body>
+<h1>Computer Screen Looks Washed Out on Windows 10: 7 Causes and 9 Fixes</h1>
+<p>A computer screen that looks washed out on Windows 10 shows faded colors, low contrast, and gray where black should be. Text goes pale, photos lose their color, and dark scenes turn into a flat gray haze. The full guide to the problem, with the 7 causes and the 9 fixes in order, is at <a href="https://pchelppro.co.uk/computer-screen-looks-washed-out-windows-10/">https://pchelppro.co.uk/computer-screen-looks-washed-out-windows-10/</a>. A slow restart is a different fault with its own clock, and it is worth knowing the two apart: a restart that drags well past the normal range has its own causes and fixes, covered at <a href="https://pchelppro.co.uk/why-is-my-computer-taking-so-long-to-restart/">https://pchelppro.co.uk/why-is-my-computer-taking-so-long-to-restart/</a>. This article works through the washed-out screen first — what it looks like, the seven settings behind it, and the nine fixes that restore normal color — then explains how to tell whether the monitor or the cable is the real culprit.</p>
+
+<h2>What Does a Washed-Out Screen Look Like?</h2>
+<p>A washed-out screen is a display that shows faded colors, low contrast, and gray instead of black. The picture is not broken in the usual sense: the screen lights up, windows open, and everything works. What is wrong is the color itself. Four symptoms show up again and again. Dark backgrounds and scenes show gray blacks instead of deep black. Photos and video look pale, with low saturation. Text and background have flat contrast, so reading takes more effort. And the desktop, menus, and browser windows all look dull, as if a thin gray film had been laid over the whole display.</p>
+<p>The cause is almost always a setting, not a dead screen. Washed-out color comes from software settings, graphics driver settings, or monitor hardware, and the settings are the place to start because they cost nothing to check and take minutes to change. Only when every setting has been ruled out does the monitor itself come under suspicion.</p>
+
+<h2>The 7 Causes of a Washed-Out Screen</h2>
+<p>Seven causes sit behind a washed-out screen on Windows 10, and each one has a visible symptom and a place where it is corrected.</p>
+<table>
+<tr><th>Cause</th><th>Visible Symptom</th><th>Where to Correct It</th></tr>
+<tr><td>HDR enabled for standard content</td><td>Dull desktop, menus, and apps</td><td>Settings &gt; System &gt; Display</td></tr>
+<tr><td>Limited RGB range sent to a full-range monitor</td><td>Gray blacks and low contrast</td><td>NVIDIA Control Panel or AMD Radeon Software</td></tr>
+<tr><td>Active color filter or Night Light</td><td>Gray, inverted, or tinted color</td><td>Settings &gt; Ease of Access &gt; Color filters, and Settings &gt; System &gt; Display</td></tr>
+<tr><td>Uncalibrated gamma, brightness, or contrast</td><td>Faded or flat image</td><td>Control Panel &gt; Color Management</td></tr>
+<tr><td>Wrong monitor picture mode</td><td>Different saturation in SDR and HDR modes</td><td>Monitor on-screen menu</td></tr>
+<tr><td>Outdated or corrupted graphics driver</td><td>Faded or discolored image</td><td>Device Manager or the graphics maker's website</td></tr>
+<tr><td>Faulty cable or failing monitor</td><td>Faded color on other computers or in the monitor menu</td><td>Cable swap or monitor service</td></tr>
+</table>
+<p>Three of these causes account for most cases: HDR left on, a limited RGB range, and a color filter or Night Light switched on by accident. All three are toggles, and all three are checked in the fixes below.</p>
+
+<h2>Why Does HDR Make the Windows 10 Desktop Look Faded?</h2>
+<p>HDR makes the Windows 10 desktop look faded because Windows shows non-HDR content — backgrounds, menus, and basic apps — with dull, flat color while HDR is on. Dell support states that this behavior matches the design specification of the monitor and is not a defect: the desktop is standard dynamic range content, and HDR mode does not brighten it the way it brightens HDR video.</p>
+<p>Intel reports the same effect from the other side. Enabling HDR can reduce color saturation and sometimes brightness on laptops, monitors, and TVs. The reason is that standard content is often stretched to the full color range of the panel, which makes it look over-saturated, while HDR mode limits standard content to the sRGB color gamut, so it looks less saturated and more accurate. In other words, the faded desktop is HDR doing its job on the wrong kind of content. Dell recommends HDR off for productivity apps and HDR on for HDR games and movies, which is the practical rule: HDR is for HDR content, and the desktop is not HDR content.</p>
+
+<h2>What Is the Difference Between Limited and Full RGB Range?</h2>
+<p>The RGB range sets the black level and white level a display shows. Limited RGB range uses values from 16 to 235, and full RGB range uses values from 0 to 255, according to AMD support. The numbers are the range of signal levels the graphics card sends, and the monitor has to expect the same range or the picture goes wrong.</p>
+<p>A mismatch between the graphics card output and the monitor setting changes contrast in a predictable way. The table below compares the three pairings and the visible result of each.</p>
+<table>
+<tr><th>Graphics Card Output</th><th>Monitor Expects</th><th>Visible Result</th></tr>
+<tr><td>Limited (16-235)</td><td>Full (0-255)</td><td>Gray blacks and a washed-out image</td></tr>
+<tr><td>Full (0-255)</td><td>Limited (16-235)</td><td>Black crush and lost shadow detail</td></tr>
+<tr><td>Full (0-255)</td><td>Full (0-255)</td><td>Normal contrast</td></tr>
+</table>
+<p>The first row is the one that matters here: a limited signal reaching a full-range monitor is the classic cause of gray blacks. The fix is to set both ends to full range, which is covered in the NVIDIA and AMD fixes below. A quick check is the Lagom LCD test: a gray background where black should be points to a limited signal on a full-range display.</p>
+
+<h2>The 9 Fixes, in Order</h2>
+<p>The nine fixes run from quick Windows toggles to graphics card and monitor settings. Work through them in order, and check the screen after each step.</p>
+
+<h3>1. Turn Off HDR</h3>
+<p>Turn off HDR in Display settings to restore normal desktop color, if the screen looks faded after HDR was enabled. Press Windows key + I to open Settings, select System, then Display, select the affected monitor under Rearrange your displays, select Windows HD Color settings, and switch off Use HDR. On older builds the toggle reads Play HDR games and apps. Dell also lists the Smart HDR option in the monitor menu as a second place to switch HDR off.</p>
+
+<h3>2. Adjust the HDR and SDR Brightness Balance</h3>
+<p>If HDR stays on, drag the HDR/SDR brightness balance slider in Windows HD Color settings to match standard content brightness with HDR content brightness. Intel states that this slider removes luminance differences between standard and HDR content. Microsoft documents a separate calibration for built-in laptop displays on Windows 10 version 1803 or later: select Change calibration settings in Windows HD Color settings, play the sample video in full screen, and drag the slider to the right if bright scenes look washed out. That feature calibrates built-in displays only. Microsoft points to the Windows HDR Calibration app for external HDR monitors, and that app runs on Windows 11. Note that Microsoft ended Windows 10 support on October 14, 2025, so newer HDR tools may not be available on Windows 10 at all.</p>
+
+<h3>3. Turn Off Color Filters</h3>
+<p>Switch off color filters in Ease of Access to remove grayscale, inverted, or tinted color. Open Settings, then Ease of Access, then Color filters, and switch off Turn on color filters. Also clear Allow the shortcut key to toggle filter on or off, if the filter turns on by accident. The shortcut Windows key + Ctrl + C toggles the active filter, which is how filters get switched on without anyone noticing. Earlier Windows 10 builds place the setting under Ease of Access, then Color and high contrast.</p>
+
+<h3>4. Turn Off Night Light</h3>
+<p>Switch off Night Light in Display settings to remove the warm color tint. Open Settings, then System, then Display, and switch off Night light under Brightness and color. Night Light warms the color temperature of the display, which is pleasant in the evening but makes every color look wrong during the day. Windows 10 version 1903 added a warning that Night Light changes how color filters look, so the two settings can interact.</p>
+
+<h3>5. Set Full RGB Range on NVIDIA Graphics</h3>
+<p>Set Output dynamic range to Full in NVIDIA Control Panel to correct gray blacks from a limited 16-235 signal. Fstoppers reports that HDMI and DisplayPort connections on NVIDIA cards can both default to limited range. Right-click the desktop and open NVIDIA Control Panel, select Display, then Change resolution, select Use NVIDIA color settings, set Output color format to RGB, set Output dynamic range to Full, and select Apply. NVIDIA's help page states that colors can appear incorrect if the monitor does not support full range, in which case revert to the default setting. The VideoLAN wiki documents a second location for video playback: Adjust video color settings, then With the NVIDIA settings, then Advanced, and set the color range to full.</p>
+
+<h3>6. Set Full RGB Range on AMD Graphics</h3>
+<p>Set Pixel Format to RGB 4:4:4 Pixel Format PC Standard (Full RGB) in AMD Radeon Software to correct a limited-range signal. Right-click the desktop and open AMD Radeon Software, select Display, open Pixel Format, and select RGB 4:4:4 Pixel Format PC Standard (Full RGB). AMD support lists Limited (16-235) and Full (0-255) as the two RGB options. TechSpot reports that AMD software selects the correct pixel format by default for most monitors. If the menu lists only 4:2:2 or 4:2:0 formats, reduce the color depth to 8-bit and select RGB 4:4:4 Full RGB.</p>
+
+<h3>7. Run Display Color Calibration</h3>
+<p>Run Display Color Calibration to reset gamma, brightness, contrast, and color balance. Open Control Panel and select Color Management, select the Advanced tab, and select Calibrate display. Drag the calibration window to the target monitor if more than one monitor is connected, then follow the prompts for gamma, brightness, contrast, and color balance, and select Finish. This is the fix for a screen that has drifted out of calibration rather than having a single wrong toggle.</p>
+
+<h3>8. Reset the Monitor Picture Mode</h3>
+<p>Set the monitor's picture mode to Standard or sRGB, and match its range setting to the graphics card output. Open the on-screen menu with the physical buttons on the monitor, select a Standard or sRGB color preset, match the range or black level setting to the graphics card output, either Full or Limited, and restore factory defaults if the image still looks faded. Intel notes that the color mode in the monitor menu stays the same when Windows switches between standard and HDR modes: HDR colors map accurately to the panel, while standard colors stretch from sRGB to the native gamut of the panel.</p>
+
+<h3>9. Update the Graphics Driver</h3>
+<p>Update the graphics driver to replace corrupted or outdated files that change color output. Right-click Start and open Device Manager, expand Display adapters, right-click the graphics card and select Update driver, then select Search automatically for drivers. Windows Report states that updating the graphics driver can correct washed-out HDR color, and Help Desk Geek lists corrupted display drivers among the most common causes of faded or discolored monitors. NVIDIA, AMD, Intel, and PC makers also publish driver downloads on their own sites.</p>
+
+<h2>How Can You Tell If the Monitor or Cable Causes the Washed-Out Look?</h2>
+<p>If the nine fixes change nothing, connect the monitor to a second computer to find the cause. Faded color on both computers points to the monitor or cable, and normal color points to settings or the graphics card on the original PC. Four isolation tests narrow it down further.</p>
+<table>
+<tr><th>Test</th><th>Result</th><th>Likely Cause</th></tr>
+<tr><td>Monitor on a second computer</td><td>Color stays faded</td><td>Monitor or cable</td></tr>
+<tr><td>Monitor on a second computer</td><td>Color looks normal</td><td>Settings or graphics card on the original PC</td></tr>
+<tr><td>Monitor on-screen menu</td><td>Menu looks faded, dim, or uneven</td><td>Backlight, power, or panel</td></tr>
+<tr><td>Screenshot viewed on another display</td><td>Screenshot looks normal</td><td>Monitor, cable, adapter, or monitor settings</td></tr>
+<tr><td>Screenshot viewed on another display</td><td>Screenshot also looks faded</td><td>Operating system, application, color profile, or source image</td></tr>
+<tr><td>Replacement video cable</td><td>Color returns to normal</td><td>Faulty cable</td></tr>
+</table>
+<p>The screenshot test is the clever one. A screenshot captures what the computer sends, not what the monitor shows, so if the screenshot looks normal on another display, the picture leaving the computer is fine and the fault is in the monitor, the cable, or the monitor settings. If the screenshot itself looks faded, the fault is upstream, in the operating system, the application, the color profile, or the source image. And a washed-out monitor signals real failure when the faded color also appears in the monitor's own menu or on other computers — that is the point at which repair or replacement, not settings, is the answer.</p>
+
+<h2>What Is the Quickest Fix Order?</h2>
+<p>The quickest fix is to turn off HDR in Display settings, then check color filters, RGB range, monitor settings, and the driver in the order below. Turn off HDR in Display settings. Switch off color filters and Night Light. Set the NVIDIA or AMD range to Full RGB. Run Display Color Calibration. Reset the monitor picture mode. Update the graphics driver. Test the monitor on a second computer. Most washed-out screens are fixed by one of the first three steps, which is why they come first.</p>
+
+<h2>A Different Problem With Its Own Clock: The Slow Restart</h2>
+<p>A washed-out screen is a color problem. A slow restart is a time problem, and it helps to know what normal looks like before deciding a restart is slow. A restart has three phases: shutdown of apps, services, and the operating system kernel; firmware (BIOS or UEFI) initialization; and Windows boot and sign-in. A normal restart takes 24 to 58 seconds on laptops with SSDs and 65 to 86 seconds on laptops with hard disk drives, based on combined averages from a Principled Technologies test of 38 Windows 10 laptops, which ended in May 2018 and was commissioned by Microsoft. Mainstream SSD laptops in that test shut down in 6.17 seconds and booted in 16.05 seconds, a combined 24.16 seconds, while mainstream hard drive laptops shut down in 16.42 seconds and booted in 47.44 seconds, a combined 69.33 seconds. Hard drives take 2.7 to 3 times longer than SSDs to shut down and boot, and the test measured 62.4 percent less shutdown time and 66.2 percent less boot time on mainstream SSD laptops than on mainstream hard drive laptops.</p>
+<p>Seven causes sit behind a slow restart: pending Windows updates, hard disk drive storage, too many startup apps, slow-closing apps and services, page file clearing at shutdown, corrupted system files or driver conflicts, and connected devices. Two facts catch people out. First, Fast Startup does not change restart time, because Restart runs a full boot cycle that bypasses Fast Startup — a shutdown followed by a power-on can start faster than a restart on the same PC. Second, Windows normally waits 5 seconds for background services to close, and clearing the page file at shutdown can add several minutes, depending on the page file size and drive speed; VPN software is a listed example of a service that can delay shutdown.</p>
+<p>The wait rule matters most. Wait at least 15 minutes on the Restarting screen before forcing a restart, according to Help Desk Geek, and keep the computer plugged in and powered on during the wait. Asurion states that a PC on the Restarting screen for more than 30 minutes is probably stuck. After the 15-minute wait, the fixes run in order: disconnect printers, USB drives, and extra monitors, then reconnect them one at a time; hold the power button for 10 seconds to force a shutdown, wait 30 seconds, and press the power button to start the computer; disable high-impact startup apps in Task Manager, opened with Ctrl + Shift + Esc, sorting by Startup impact — Microsoft Teams, Adobe Creative Cloud, Steam, and Discord are among the common culprits; filter Event Viewer for event 203 to list the apps and services that delayed shutdown; run DISM, then SFC, to replace corrupted system files, with Microsoft instructing Windows 10 users to run DISM before SFC; boot into Safe Mode through the Windows Recovery Environment to remove a faulty update or driver; and replace the hard disk drive with an SSD, if Task Manager lists the drive as HDD, which is the one fix that cuts both shutdown and boot times at once.</p>
+
+<h2>Putting It Together</h2>
+<p>A computer screen that looks washed out on Windows 10 shows faded color, low contrast, and gray blacks, and each of the seven causes above has a matching setting or test. Start with the toggles — HDR off, color filters off, Night Light off — then match the RGB range on both ends, calibrate, reset the monitor mode, and update the driver. If the picture is still faded, the isolation tests say whether the monitor or the cable is at fault, and a faded monitor menu or faded color on a second computer is the sign that the hardware itself has failed. And if the problem is not color at all but time — a restart that will not finish — remember the clock: 24 to 58 seconds is normal on an SSD laptop, 15 minutes is the wait before forcing a restart, and 30 minutes on the Restarting screen means the machine is probably stuck.</p>
+
+<p>More from PC Help Pro: our computer guides on FreeWebHostingArea and Pantheon.</p>
+</body>
+</html>
